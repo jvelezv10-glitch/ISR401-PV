@@ -11,7 +11,7 @@
         </mxCell>
 
         <!-- Actores externos -->
-        <mxCell id="cli" value="Cliente o&lt;br&gt;Usuario" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#262626;strokeWidth=1.8;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#1A1A1A;" vertex="1" parent="1">
+        <mxCell id="cli" value="Cliente&lt;br&gt;(persona o empresa)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#262626;strokeWidth=1.8;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#1A1A1A;" vertex="1" parent="1">
           <mxGeometry x="60" y="120" width="200" height="76" as="geometry" />
         </mxCell>
 
