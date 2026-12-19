@@ -1,0 +1,96 @@
+% TA-PFC-02 · NEXORA · Paca Pilataza L. A., Velez Vinces J. G. (Paralelo B)
+% Compilar: pdflatex main -> bibtex main -> pdflatex main -> pdflatex main
+% Las referencias estan en referencias.bib (misma carpeta).
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{mathptmx}
+\usepackage[margin=2.5cm, headheight=15pt]{geometry}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{uteqgreen}{RGB}{18, 112, 58}
+\definecolor{tableheader}{RGB}{235, 242, 238}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\captionsetup{font=small, labelfont=bf, labelsep=period, skip=4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.22}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small UTEQ $\cdot$ Ingenier\'ia de Requerimientos (ISR-401)}
+\fancyhead[R]{\small TA-PFC-02 $\cdot$ Elicitaci\'on, an\'alisis y casos de uso}
+\fancyfoot[L]{\small Paca Pilataza L. A., V\'elez Vinces J. G.}
+\fancyfoot[R]{\small P\'agina \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+
+\begin{document}
+
+% ==================== ENCABEZADO ====================
+\begin{center}
+    {\Large \textbf{Elicitaci\'on, An\'alisis, Priorizaci\'on y Casos de Uso de los Requisitos de NEXORA, Plataforma de Promoci\'on y Difusi\'on de Servicios de Profesionales Independientes y Establecimientos Comerciales}} \\[8pt]
+
+    {\normalsize Luis Alberto Paca Pilataza\textsuperscript{1}, Jostin Gustavo V\'elez Vinces\textsuperscript{1}} \\[4pt]
+    {\small \textsuperscript{1} Carrera de Ingenier\'ia de Software -- Cuarto Nivel Paralelo B, Facultad de Ciencias de la Computaci\'on, \\
+    Universidad T\'ecnica Estatal de Quevedo (UTEQ). Quevedo, Ecuador \\
+    \texttt{lpacap@uteq.edu.ec}, \texttt{jvelezv10@uteq.edu.ec}}
+\end{center}
+
+\vspace{4pt}
+\hrule
+\vspace{6pt}
+
+% ==================== A. REGISTRO DE CORRECCIONES DE LA E1 ====================
+\section*{A. Registro de correcciones de la entrega 1}
+\addcontentsline{toc}{section}{A. Registro de correcciones de la entrega 1}
+
+% ==================== B. EJECUCION DE LA ELICITACION ====================
+\section*{B. Ejecuci\'on de la elicitaci\'on}
+\addcontentsline{toc}{section}{B. Ejecuci\'on de la elicitaci\'on}
+
+% ==================== C. REQUISITOS FUNCIONALES CANDIDATOS ====================
+\section*{C. Requisitos funcionales candidatos}
+\addcontentsline{toc}{section}{C. Requisitos funcionales candidatos}
+
+% ==================== D. ANALISIS DE LOS REQUISITOS ====================
+\section*{D. An\'alisis de los requisitos}
+\addcontentsline{toc}{section}{D. An\'alisis de los requisitos}
+
+% ==================== E. PRIORIZACION MOSCOW ====================
+\section*{E. Priorizaci\'on MoSCoW}
+\addcontentsline{toc}{section}{E. Priorizaci\'on MoSCoW}
+
+% ==================== F. MODELO DE CASOS DE USO ====================
+\section*{F. Modelo de casos de uso}
+\addcontentsline{toc}{section}{F. Modelo de casos de uso}
+
+% ==================== G. DECLARACION DE USO DE IA ====================
+\section*{G. Declaraci\'on de uso de inteligencia artificial}
+\addcontentsline{toc}{section}{G. Declaraci\'on de uso de inteligencia artificial}
+
+% ==================== REFERENCIAS ====================
+% Se activa cuando el texto tenga la primera cita (\cite{...}):
+% \bibliographystyle{ieeetr}
+% \bibliography{referencias}
+
+\end{document}

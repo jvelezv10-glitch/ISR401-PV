@@ -17,6 +17,7 @@ Repositorio del Proyecto Fin de Curso (PFC) de Ingeniería de Requerimientos (IS
 | `PFC/E1/instrumentos/` | Guion de entrevista, guía de observación, cuestionario de encuesta y modelo de consentimiento informado | `guion-entrevista.tex`, `guia-observacion.tex`, `cuestionario.tex`, `consentimiento/consentimiento-modelo.tex` | — |
 | `PFC/E1/evidencias/` | Notas anonimizadas y `MANIFIESTO.md` de las evidencias privadas | — | — |
 | `PFC/E1/modelos/` | Fuentes editables de los modelos | — | — |
+| `TA-PFC-02/` | TA-PFC-02: elicitación con evidencias, análisis, priorización y casos de uso (instrucciones de compilación en `TA-PFC-02/README.md`) | `main.tex` | — |
 
 ## Cómo compilar `PFC/E1/main.tex`
 
