@@ -64,6 +64,34 @@
 \section*{A. Registro de correcciones de la entrega 1}
 \addcontentsline{toc}{section}{A. Registro de correcciones de la entrega 1}
 
+Con base en las observaciones emitidas por el docente sobre la entrega 1 (\texttt{PFC/E1/}), el equipo aplic\'o correcciones inmediatas en el repositorio entre el 3 y el 4 de diciembre de 2026 y program\'o ajustes complementarios que se resuelven con las evidencias de esta segunda entrega. En la Tabla~\ref{tab:correcciones-e1} se detalla cada observaci\'on, el cambio aplicado o planificado y el \emph{commit} correspondiente para su trazabilidad.
+
+\begin{table}[H]
+\centering
+\caption{Registro de correcciones a las observaciones de la entrega 1}
+\label{tab:correcciones-e1}
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|C{0.7cm}|L{3.5cm}|Y|L{2.8cm}|}
+\hline
+\rowcolor{tableheader}
+\textbf{N.\textsuperscript{o}} & \textbf{Observaci\'on del docente (E1)} & \textbf{Cambio aplicado o acci\'on correctiva} & \textbf{Commit / estado} \\
+\hline
+1 & Inclusi\'on de partes interesadas que no pertenecen al sistema (equipo de an\'alisis y docente de la asignatura). & Se retiraron ambos roles de la tabla de partes interesadas, de la valoraci\'on poder--inter\'es y de la matriz (\texttt{PFC/E1/main.tex} y \texttt{matriz-poder-interes.tex}), y se incorporaron las empresas que contratan profesionales independientes y los gremios y asociaciones de Quevedo. & \texttt{ab68a83} (03/12/2026) --- Aplicado \\
+\hline
+2 & Diagrama de contexto desactualizado frente a las nuevas partes interesadas del dominio. & Se actualiz\'o el diagrama de contexto para incluir a las empresas contratantes tanto en la fuente editable (\texttt{PFC/E1/modelos/diagrama-contexto.drawio}) como en la figura de \texttt{PFC/E1/main.tex}. & \texttt{2ce2f05}, \texttt{afd896f} (03/12/2026) --- Aplicado \\
+\hline
+3 & Uso de una herramienta de IA sobre archivos privados para calcular huellas SHA-256 de audios y consentimientos firmados. & Se corrigi\'o la declaraci\'on de uso de IA en \texttt{PFC/E1/main.tex}, se recalcularon manualmente las siete huellas en PowerShell (\texttt{Get-FileHash -Algorithm SHA256}) confirmando coincidencia con \texttt{MANIFIESTO.md}, se reforz\'o la secci\'on F prohibiendo procesar material identificable con IA y se recompil\'o \texttt{PFC/E1/main.pdf}. & \texttt{bc0157f} (03/12/2026), \texttt{129abb7} (04/12/2026) --- Aplicado \\
+\hline
+4 & Duraci\'on insuficiente de las entrevistas iniciales de la entrega 1 (8, 5 y 3 minutos). & Para la entrega 2 se ejecutan entrevistas ampliadas (\texttt{Nexora-01} versi\'on larga y nuevos participantes desde \texttt{Nexora-04}) con una duraci\'on m\'inima de 20 minutos, registrando hora de inicio y fin, notas anonimizadas y huellas SHA-256 locales sin IA. & En curso en E2 (se actualizar\'a con los \emph{commits} de la secci\'on B) \\
+\hline
+5 & Objetivos de negocio sin l\'inea base medida en campo y presencia de frases en primera persona en \texttt{PFC/E1/main.tex}. & Se actualizar\'an los objetivos de negocio de la entrega 1 con el tiempo real medido en la entrevista ampliada \texttt{Nexora-01}, se eliminar\'a la primera persona y se recompilar\'a \texttt{PFC/E1/main.pdf}. & Planificado (21/12/2026; \emph{commit} pendiente de registro) \\
+\hline
+6 & N\'umero limitado de referencias bibliogr\'aficas IEEE en la entrega 1 (siete fuentes). & Se ampliar\'a \texttt{TA-PFC-02/referencias.bib} con referencias IEEE reales, recientes y revisadas por el equipo, citadas en las secciones de elicitaci\'on, an\'alisis, priorizaci\'on MoSCoW y casos de uso. & Planificado (23/12/2026; \emph{commit} pendiente de registro) \\
+\hline
+\end{tabularx}
+\end{table}
+
 % ==================== B. EJECUCION DE LA ELICITACION ====================
 \section*{B. Ejecuci\'on de la elicitaci\'on}
 \addcontentsline{toc}{section}{B. Ejecuci\'on de la elicitaci\'on}
