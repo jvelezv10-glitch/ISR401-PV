@@ -12,5 +12,7 @@ Los archivos de esta lista contienen datos personales (firmas, cédulas, voces) 
 | `2026-12-19_Propietario_Nexora-01_Consentimiento.pdf` | Consentimiento firmado (escaneo) | Nexora-01 | 19/12/2026 | — | `8C8B4770CA292CBD80B51262F88F92FD52092AE330D20CC37F5C7124679C2374` |
 | `2026-12-19_Propietario_Nexora-06_Audio.mp4` | Audio de entrevista | Nexora-06 | 19/12/2026 | 00:29:07 | `2BDA92094F79B9A033A264013FB9D171A778009D4403E9F4462A78D36C5891B9` |
 | `2026-12-19_Propietario_Nexora-06_Consentimiento.pdf` | Consentimiento firmado (escaneo) | Nexora-06 | 19/12/2026 | — | `43CEDC2805DD28B895A9E67C971DF8DE65818EDA149EB94F6443BC8E0A75332E` |
+| `2026-12-21_Pintor_Nexora-07_Audio.mp4` | Audio de entrevista | Nexora-07 | 21/12/2026 | 00:20:41 | `5C515E17D9C019EE95643A921628CDD3B0B52A52BE339B5403597080FFEDD64E` |
+| `2026-12-21_Pintor_Nexora-07_Consentimiento.pdf` | Consentimiento firmado (escaneo) | Nexora-07 | 21/12/2026 | — | `E80D2A7ACC1E60CDE319CBE5045231FA7DEA6C247C5FCA8D577765D59C263DF4` |
 
 En la carpeta pública `evidencias/` solo hay material anonimizado: las notas de cada entrevista identificadas con el código del participante. La carta de aceptación de la organización cliente está registrada en `PFC/E1/evidencias/MANIFIESTO.md` y sigue vigente.

@@ -8,7 +8,7 @@ Entrega 2 del Proyecto Fin de Curso (PFC) de Ingeniería de Requerimientos (ISR-
 |---|---|
 | `main.tex` | Documento principal de la entrega 2 (estructura de secciones A a G) |
 | `referencias.bib` | Referencias bibliográficas en formato BibTeX, estilo IEEE (`ieeetr`) |
-| `evidencias/` | Notas anonimizadas de las entrevistas Nexora-01, Nexora-04, Nexora-05 y Nexora-06 (un archivo `.md` por entrevista) y `MANIFIESTO.md` con las huellas SHA-256 de los audios y consentimientos privados |
+| `evidencias/` | Notas anonimizadas de las entrevistas Nexora-01, Nexora-04, Nexora-05, Nexora-06 y Nexora-07 (un archivo `.md` por entrevista) y `MANIFIESTO.md` con las huellas SHA-256 de los audios y consentimientos privados |
 
 ## Cómo compilar `main.tex`
 
