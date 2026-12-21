@@ -34,6 +34,7 @@
 
 - [03:55] Usa Google Maps para negocios, como distribuidoras de pintura. Para maestros no, porque salen empresas.
 - [04:18] Nunca ha usado una aplicación para encontrar servicios.
+- [04:26] Su hija le comentó que existe una aplicación para encontrar maestros, pero que casi no hay maestros de aquí registrados.
 
 ## 4. ¿Qué información considera importante antes de comunicarse con un profesional?
 
