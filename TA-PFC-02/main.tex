@@ -246,6 +246,8 @@ Solo Nexora-01 es familiar directo de un integrante del equipo, como se declar\'
 \section*{C. Requisitos funcionales candidatos}
 \addcontentsline{toc}{section}{C. Requisitos funcionales candidatos}
 
+En la siguiente tabla se presentan los requisitos funcionales candidatos de NEXORA. La mayor\'ia sali\'o de las ocho entrevistas de esta entrega. Algunos tambi\'en se apoyan en la encuesta a usuarios, y otros vienen de los objetivos y las partes interesadas de la E1. La columna ``Fuente'' indica de d\'onde sale cada requisito. En las entrevistas se pone el c\'odigo del participante y el minuto del audio donde empieza la respuesta, por ejemplo Nexora-05 [03:19]. En la encuesta se pone Encuesta-01 y el n\'umero de pregunta, por ejemplo P11. ``E1'' se refiere a la primera entrega, junto con el objetivo o la parte interesada que corresponde. Las notas de las entrevistas y el resumen de la encuesta est\'an en \texttt{TA-PFC-02/evidencias/}.
+
 \begingroup
 \footnotesize
 \renewcommand{\arraystretch}{1.08}
@@ -267,13 +269,13 @@ RF-02 & El sistema deber\'a permitir al cliente filtrar los resultados de una b\
 \hline
 RF-03 & El sistema deber\'a permitir al profesional registrar en su perfil los sectores y cantones donde trabaja, sin publicar la direcci\'on de su domicilio. & Nexora-05~[09:51], Nexora-07~[07:42], Nexora-04~[11:11] \\
 \hline
-RF-04 & El sistema deber\'a permitir al profesional y al propietario publicar en su perfil fotos o videos de trabajos realizados, clasificados por tipo de trabajo. & Nexora-04~[08:34] y~[17:24], Nexora-05~[07:46] y~[08:50], Nexora-06~[09:32] y~[15:26], Nexora-07~[06:01] \\
+RF-04 & El sistema deber\'a permitir al profesional y al propietario publicar en su perfil fotos o videos de trabajos realizados, clasificados por tipo de trabajo. & Nexora-04~[08:34] y~[17:24], Nexora-05~[07:46] y~[08:50], Nexora-06~[09:32] y~[15:26], Nexora-07~[06:01], Encuesta-01~(P7, P10, P11) \\
 \hline
 RF-05 & El sistema deber\'a permitir al profesional y al propietario indicar, de forma opcional, un precio referencial para cada servicio, como valor m\'inimo o como rango. El sistema deber\'a mostrar junto al precio un aviso de que el valor final se acuerda con el proveedor. & Nexora-04~[14:58], Nexora-05~[16:57], Nexora-06~[10:58] \\
 \hline
 RF-06 & El sistema deber\'a permitir al cliente abrir una conversaci\'on de WhatsApp o iniciar una llamada con el profesional o propietario desde su perfil. & Nexora-01~[24:53], Nexora-04~[17:56], Nexora-05~[16:24], Nexora-06~[15:23], Nexora-07~[16:35] \\
 \hline
-RF-07 & El sistema deber\'a permitir al cliente que reciba un enlace de opini\'on publicar una opini\'on sobre un servicio recibido, con una calificaci\'on de una a cinco estrellas y un comentario. El sistema deber\'a registrar y mostrar autom\'aticamente la fecha de publicaci\'on, sin que el cliente pueda modificarla. & Nexora-04~[20:31], Nexora-05~[22:45], Nexora-07~[16:54] \\
+RF-07 & El sistema deber\'a permitir al cliente que reciba un enlace de opini\'on publicar una opini\'on sobre un servicio recibido, con una calificaci\'on de una a cinco estrellas y un comentario. El sistema deber\'a registrar y mostrar autom\'aticamente la fecha de publicaci\'on, sin que el cliente pueda modificarla. & Nexora-04~[20:31], Nexora-05~[22:45], Nexora-07~[16:54], Encuesta-01~(P10, P11) \\
 \hline
 RF-08 & El sistema deber\'a permitir al profesional y al propietario publicar una respuesta a cada opini\'on recibida en su perfil. El sistema no deber\'a permitirles eliminar las opiniones recibidas. & Nexora-04~[20:31] y~[20:59], Nexora-06~[22:55], Nexora-07~[17:17] \\
 \hline
@@ -456,6 +458,11 @@ OB-3. Ofrecer opciones cercanas & RF-02, RF-03, RF-12, RF-19 y RF-20 \\
 \end{table}
 
 La organizaci\'on cliente usa el sistema como propietaria de un establecimiento o como empresa que contrata. Los gremios y la Superintendencia no lo usan directamente. La protecci\'on de datos se refleja en RF-03, RF-13 y RF-20.
+
+\subsection*{D.4. Requisitos sin un objetivo de negocio directo}
+\addcontentsline{toc}{subsection}{D.4. Requisitos sin un objetivo de negocio directo}
+
+RF-04, RF-05, RF-07, RF-08, RF-09, RF-13, RF-15, RF-17 y RF-18 no aparecen en la tabla de objetivos, porque ninguno de los tres objetivos mide la confianza. Se mantienen porque responden a la visi\'on de la E1, que busca que el cliente pueda ``encontrar a alguien de confianza cerca de su casa en pocos minutos''. En la encuesta, el problema m\'as mencionado fue no saber si el profesional era de confianza (11 de 20 respuestas, P6). Las fotos (RF-04), el precio referencial (RF-05), las opiniones y sus respuestas (RF-07, RF-08 y RF-17), la garant\'ia (RF-09) y la verificaci\'on (RF-13) le dan al cliente informaci\'on para decidir antes de contactar. RF-15 ayuda a que esa informaci\'on sea real, porque permite reportar rese\~nas falsas y perfiles sospechosos. RF-18 tiene una raz\'on m\'as pr\'actica: algunas empresas necesitan factura para contratar (Nexora-05 [11:21]).
 
 % ==================== E. PRIORIZACION MOSCOW ====================
 \section*{E. Priorizaci\'on MoSCoW}
