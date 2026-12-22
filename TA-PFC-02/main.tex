@@ -81,11 +81,11 @@ Con base en las observaciones emitidas por el docente sobre la entrega 1 (\textt
 \hline
 2 & Uso de una herramienta de IA sobre archivos privados para calcular huellas SHA-256 de audios y consentimientos firmados. & Se corrigi\'o la declaraci\'on de uso de IA en \texttt{PFC/E1/main.tex}, se recalcularon manualmente las siete huellas en PowerShell (\texttt{Get-FileHash -Algorithm SHA256}) confirmando coincidencia con \texttt{MANIFIESTO.md}, se reforz\'o la secci\'on F prohibiendo procesar material identificable con IA y se recompil\'o \texttt{PFC/E1/main.pdf}. & \texttt{bc0157f}, \texttt{129abb7} (03/12/2026) --- Aplicado \\
 \hline
-3 & La organizaci\'on cliente (empresa de balanzas) no evidenciaba presentar el problema que resuelve NEXORA. & Se aplic\'o una nueva entrevista ampliada al propietario de la organizaci\'on cliente (\texttt{Nexora-01}, 30 minutos), en la que detalla que contrata soldadores y pintores para las b\'asculas y cu\'anto tiempo demora en encontrarlos, respaldando el problema desde su rol de contratante. & En curso en E2 (se actualizar\'a con el \emph{commit} de las notas de \texttt{Nexora-01} en la secci\'on B) \\
+3 & La organizaci\'on cliente (empresa de balanzas) no evidenciaba presentar el problema que resuelve NEXORA. & Se aplic\'o una nueva entrevista ampliada al propietario de la organizaci\'on cliente (\texttt{Nexora-01}, 31 min 6 s), en la que detalla que contrata soldadores y pintores para las b\'asculas y cu\'anto tiempo demora en encontrarlos, respaldando el problema desde su rol de contratante. & \texttt{e12a300} (19/12/2026), \texttt{81b077f} (20/12/2026) --- Aplicado \\
 \hline
-4 & Duraci\'on insuficiente de las entrevistas iniciales de la entrega 1 (8, 5 y 3 minutos). & Para la entrega 2 se ejecutan entrevistas ampliadas (\texttt{Nexora-01} versi\'on larga y nuevos participantes desde \texttt{Nexora-04}) con una duraci\'on m\'inima de 20 minutos, registrando hora de inicio y fin, notas anonimizadas y huellas SHA-256 locales sin IA. & En curso en E2 (se actualizar\'a con los \emph{commits} de la secci\'on B) \\
+4 & Duraci\'on insuficiente de las entrevistas iniciales de la entrega 1 (8, 5 y 3 minutos). & Para la entrega 2 se ejecutaron cinco entrevistas ampliadas de 20 a 31 minutos (\texttt{Nexora-01} y \texttt{Nexora-04} a \texttt{Nexora-07}) y tres entrevistas complementarias de 7 a 13 minutos (\texttt{Nexora-08} a \texttt{Nexora-10}), con notas anonimizadas y huellas SHA-256 locales sin IA. & \texttt{e12a300}, \texttt{81b077f}, \texttt{395e5d5}, \texttt{79c4539} (19--21/12/2026) --- Aplicado \\
 \hline
-5 & Objetivos de negocio sin l\'inea base medida en campo y presencia de frases en primera persona en \texttt{PFC/E1/main.tex}. & Se actualizar\'an los objetivos de negocio de la entrega 1 con el tiempo real medido en la entrevista ampliada \texttt{Nexora-01}, se eliminar\'a la primera persona y se recompilar\'a \texttt{PFC/E1/main.pdf}. & Planificado (21/12/2026; \emph{commit} pendiente de registro) \\
+5 & Objetivos de negocio sin l\'inea base medida en campo y presencia de frases en primera persona en \texttt{PFC/E1/main.tex}. & Se actualizaron los objetivos de negocio de la entrega 1 con la l\'inea base medida en la entrevista ampliada \texttt{Nexora-01}, se elimin\'o la primera persona y se recompil\'o \texttt{PFC/E1/main.pdf}. & \texttt{8db2a89} (21/12/2026) --- Aplicado \\
 \hline
 \end{tabularx}
 \end{table}
@@ -266,6 +266,16 @@ RF-08 & El sistema deber\'a permitir al profesional y al propietario publicar un
 RF-09 & El sistema deber\'a permitir al profesional y al propietario indicar en su perfil el tiempo de garant\'ia que ofrecen por cada servicio. & Nexora-05~[06:49], Nexora-06~[10:19], Nexora-07~[19:33] \\
 \hline
 RF-10 & El sistema deber\'a permitir al cliente consultar los perfiles publicados sin crear una cuenta. & Nexora-05~[19:07] \\
+\hline
+RF-11 & El sistema deber\'a permitir al profesional independiente y al propietario de establecimiento comercial registrar una cuenta ingresando su nombre, n\'umero telef\'onico verificado mediante c\'odigo y categor\'ia de oficio o negocio, as\'i como actualizar los datos de su perfil cuando cambien su n\'umero, horario o servicios. & Nexora-04~[18:20], Nexora-07~[13:52], Nexora-09~[12:44] \\
+\hline
+RF-12 & El sistema deber\'a permitir al propietario de establecimiento comercial registrar y mostrar en su perfil el nombre del local, la direcci\'on f\'isica con ubicaci\'on en mapa, los horarios de atenci\'on (incluidos feriados), si atiende a domicilio o solo en local, si emite factura y fotograf\'ias del establecimiento. & Nexora-06~[08:56], [15:08], [15:53] y~[24:22], Nexora-04~[17:24], Nexora-08~[03:59], Nexora-10~[06:24] y~[09:22] \\
+\hline
+RF-13 & El sistema deber\'a permitir al profesional y al propietario solicitar de forma opcional la verificaci\'on de su identidad o negocio para mostrar un sello de ``verificado'' en su perfil, sin mostrar en p\'ublico su n\'umero de c\'edula, afiliaci\'on ni documentos de respaldo. & Nexora-05~[20:05], Nexora-01~[25:17], Nexora-06~[15:59], Nexora-07~[08:53] \\
+\hline
+RF-14 & El sistema deber\'a permitir al administrador revisar los perfiles registrados, las solicitudes de verificaci\'on y las fotograf\'ias publicadas para aprobar, suspender o retirar perfiles falsos o contenido que no corresponda a trabajos reales. & Nexora-06~[26:29], Nexora-04~[09:12] y~[21:25], Nexora-05~[10:44], Nexora-08~[05:20] y~[07:10], Nexora-10~[11:47] \\
+\hline
+RF-15 & El sistema deber\'a permitir a los usuarios, profesionales y propietarios reportar rese\~nas ofensivas o falsas y perfiles sospechosos indicando el motivo, para que el administrador los revise y resuelva el reporte. & Nexora-06~[22:55] y~[26:29], Nexora-04~[09:12], Nexora-08~[07:10] \\
 \hline
 \end{tabularx}
 \end{table}
