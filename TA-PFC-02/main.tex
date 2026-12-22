@@ -263,7 +263,7 @@ Solo Nexora-01 es familiar directo de un integrante del equipo, como se declar\'
 \endhead
 RF-01 & El sistema deber\'a permitir al cliente buscar profesionales y establecimientos comerciales por oficio o tipo de servicio y por especialidad, por ejemplo soldador de estructura, pintor industrial o vidrier\'ia. & Nexora-01~[22:05], Nexora-04~[06:58], Nexora-05~[05:17], Nexora-07~[03:55] \\
 \hline
-RF-02 & El sistema deber\'a permitir al cliente filtrar los resultados de una b\'usqueda por ciudad, por sector o por ambos a la vez. & Nexora-05~[03:19], Nexora-07~[07:00], Nexora-01~[22:29] \\
+RF-02 & El sistema deber\'a permitir al cliente filtrar los resultados de una b\'usqueda por ciudad, por sector o por ambos a la vez. Si no hay resultados en el sector elegido, el sistema deber\'a mostrar los proveedores de sectores colindantes. & Nexora-05~[03:19], Nexora-07~[07:00], Nexora-01~[22:29], E1, OB-3 \\
 \hline
 RF-03 & El sistema deber\'a permitir al profesional registrar en su perfil los sectores y cantones donde trabaja, sin publicar la direcci\'on de su domicilio. & Nexora-05~[09:51], Nexora-07~[07:42], Nexora-04~[11:11] \\
 \hline
@@ -295,7 +295,7 @@ RF-17 & El sistema deber\'a permitir al profesional y al propietario generar un 
 \hline
 RF-18 & El sistema deber\'a permitir al profesional sin local de atenci\'on al p\'ublico indicar en su perfil si emite factura. & Nexora-05 [11:21] \\
 \hline
-RF-19 & El sistema deber\'a permitir al administrador crear, modificar y desactivar las categor\'ias de servicios y los sectores geogr\'aficos. & E1, parte interesada 4 \\
+RF-19 & El sistema deber\'a permitir al administrador crear, modificar y desactivar las categor\'ias de servicios y los sectores geogr\'aficos, e indicar qu\'e sectores son colindantes entre s\'i. & E1, parte interesada 4 y OB-3 \\
 \hline
 RF-20 & El sistema deber\'a registrar la fecha, la hora y los filtros de cada b\'usqueda, si mostr\'o proveedores del sector buscado o de uno colindante, y el momento en que el cliente inicia un contacto, sin guardar datos que lo identifiquen. & E1, OB-1 y OB-3 \\
 \hline
@@ -359,9 +359,9 @@ RF-08 & RF-07 & Si no hay opiniones publicadas, no hay nada que responder. \\
 \hline
 RF-01 & RF-11 & La b\'usqueda por oficio usa la categor\'ia que cada proveedor registra en su cuenta. \\
 \hline
-RF-02 & RF-03 y RF-12 & El filtro por ciudad y sector necesita las zonas de trabajo del profesional o la direcci\'on del local. \\
+RF-02 & RF-03, RF-12 y RF-19 & El filtro por ciudad y sector necesita las zonas de trabajo del profesional o la direcci\'on del local, y de RF-19 salen los sectores colindantes. \\
 \hline
-RF-01 y RF-02 & RF-19 & Dependen de las listas de categor\'ias y sectores. \\
+RF-01 & RF-19 & Depende de la lista de categor\'ias. \\
 \hline
 RF-06 & RF-11 & La conversaci\'on de WhatsApp se abre con el n\'umero verificado al registrarse. \\
 \hline
@@ -464,6 +464,93 @@ La organizaci\'on cliente usa el sistema como propietaria de un establecimiento 
 % ==================== F. MODELO DE CASOS DE USO ====================
 \section*{F. Modelo de casos de uso}
 \addcontentsline{toc}{section}{F. Modelo de casos de uso}
+
+\subsection*{CU-03. Buscar y contactar a un proveedor}
+\addcontentsline{toc}{subsection}{CU-03. Buscar y contactar a un proveedor}
+
+\begin{table}[H]
+\centering
+\caption{Ficha del caso de uso CU-03}
+\label{tab:cu03}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{|L{4.0cm}|Y|}
+\hline
+\rowcolor{tableheader}
+\textbf{Campo} & \textbf{Descripci\'on} \\
+\hline
+\textbf{ID} & CU-03 \\
+\hline
+\textbf{Nombre} & Buscar y contactar a un proveedor \\
+\hline
+\textbf{Actor principal} & Cliente (persona o empresa que necesita un servicio) \\
+\hline
+\textbf{Objetivo} & Encontrar un profesional o establecimiento adecuado e iniciar el contacto en menos de 10 minutos (OB-1) \\
+\hline
+\textbf{Requisitos relacionados} & RF-01, RF-02, RF-06, RF-10 y RF-20 \\
+\hline
+\textbf{Nota} & El cliente no necesita crear una cuenta ni iniciar sesi\'on (RF-10). \\
+\hline
+\end{tabularx}
+\end{table}
+
+\textbf{Precondiciones}
+\begin{itemize}[leftmargin=1.8em, itemsep=2pt]
+    \item Existe al menos un perfil publicado en el sistema.
+    \item Las categor\'ias de servicios y los sectores est\'an registrados (RF-19).
+\end{itemize}
+
+\textbf{Flujo principal}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El cliente indica el oficio o tipo de servicio que necesita y, si la conoce, la especialidad.
+    \item El sistema registra la b\'usqueda con su fecha y hora, y muestra los profesionales y establecimientos que ofrecen ese servicio.
+    \item El cliente filtra los resultados por ciudad, por sector o por ambos.
+    \item El sistema muestra los proveedores que cumplen los filtros. En la b\'usqueda ya registrada, agrega los filtros usados y si hubo proveedores del sector elegido.
+    \item El cliente selecciona un perfil.
+    \item El sistema muestra la informaci\'on publicada en el perfil, como servicios, fotos, precio referencial y opiniones.
+    \item El cliente elige contactar al proveedor por WhatsApp.
+    \item El sistema registra el momento del contacto y abre una conversaci\'on de WhatsApp con el n\'umero del proveedor.
+\end{enumerate}
+
+\textbf{Flujos alternativos}
+
+\textit{2a. Ning\'un proveedor ofrece ese servicio}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema registra la b\'usqueda como b\'usqueda sin resultados e informa que no hay proveedores para ese servicio.
+    \item El cliente vuelve al paso 1 para buscar otro servicio, lo que cuenta como una b\'usqueda nueva, o termina el caso de uso.
+\end{enumerate}
+
+\textit{3a. El cliente no filtra los resultados}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El cliente revisa los resultados del paso 2 sin aplicar filtros.
+    \item El flujo sigue en el paso 5. La b\'usqueda queda registrada sin filtros.
+\end{enumerate}
+
+\textit{4a. No hay proveedores en el sector elegido}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema informa que no hay resultados en ese sector y muestra los proveedores de sectores colindantes, si existen.
+    \item En la b\'usqueda ya registrada, el sistema agrega los filtros usados y si se mostraron proveedores de sectores colindantes.
+    \item El cliente selecciona uno de esos perfiles y el flujo sigue en el paso 6, o cambia los filtros y vuelve al paso 3.
+\end{enumerate}
+
+\textit{6a. El perfil no convence al cliente}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El cliente regresa a los resultados.
+    \item El sistema muestra los resultados con los mismos filtros y el flujo vuelve al paso 5.
+\end{enumerate}
+
+\textit{7a. El cliente prefiere llamar}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El cliente elige contactar al proveedor por llamada.
+    \item El sistema registra el momento del contacto e inicia la llamada al n\'umero del proveedor. El caso de uso termina.
+\end{enumerate}
+
+\textbf{Postcondiciones}
+\begin{itemize}[leftmargin=1.8em, itemsep=2pt]
+    \item \textbf{Si termina con \'exito:} el cliente tiene abierta una conversaci\'on de WhatsApp o una llamada con el proveedor elegido. Quedaron registrados la fecha, la hora y, si el cliente filtr\'o, los filtros usados y si hubo proveedores del sector o de uno colindante, y el momento del contacto.
+    \item \textbf{Si termina sin contacto:} queda registrada solo la b\'usqueda.
+    \item \textbf{En ambos casos:} no se guarda ning\'un dato que identifique al cliente.
+\end{itemize}
 
 % ==================== G. DECLARACION DE USO DE IA ====================
 \section*{G. Declaraci\'on de uso de inteligencia artificial}
