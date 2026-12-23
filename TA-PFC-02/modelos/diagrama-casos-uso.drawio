@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net" modified="2026-12-22T23:59:00.000Z" agent="draw.io" version="24.7.17" type="device">
+  <diagram id="nexora-casos-uso" name="Diagrama general de casos de uso NEXORA">
+    <mxGraphModel dx="1420" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Limite del sistema: Sistema NEXORA (blanco y negro) -->
+        <mxCell id="sys" value="Sistema NEXORA" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=center;spacingTop=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.4;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="320" y="30" width="700" height="750" as="geometry" />
+        </mxCell>
+
+        <!-- Actores externos (fuera del limite del sistema) -->
+        <mxCell id="actCli" value="Cliente&lt;br&gt;&lt;font style=&quot;font-size:10px;font-weight:normal;&quot;&gt;(persona o empresa)&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="120" y="135" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actProv" value="Proveedor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="70" y="375" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actProf" value="Profesional&lt;br&gt;independiente" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="195" y="545" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actProp" value="Propietario de&lt;br&gt;establecimiento" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="195" y="675" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actAdm" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1105" y="585" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Generalizacion de actores (triangulo vacio hacia Proveedor) -->
+        <mxCell id="genProf" value="" style="endArrow=block;endFill=0;endSize=10;html=1;strokeColor=#000000;strokeWidth=1.4;" edge="1" parent="1" source="actProf" target="actProv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="genProp" value="" style="endArrow=block;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="actProp" target="actProv">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="88" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Casos de uso: columna izquierda -->
+        <mxCell id="cu03" value="CU-03: Buscar y&lt;br&gt;contactar proveedor" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="107" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucOp" value="Publicar opinión&lt;br&gt;de servicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="195" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucRp" value="Reportar perfil&lt;br&gt;o reseña" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="278" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cu01" value="CU-01: Registrar&lt;br&gt;cuenta y perfil" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="364" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucAc" value="Actualizar perfil&lt;br&gt;y evidencias" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="446" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucGe" value="Gestionar opiniones&lt;br&gt;y enlaces" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="522" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucZo" value="Registrar zonas&lt;br&gt;y facturación" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="598" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucLo" value="Publicar datos del&lt;br&gt;establecimiento" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="690" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <!-- Casos de uso: columna derecha -->
+        <mxCell id="ucFi" value="Filtrar por ciudad&lt;br&gt;y sector" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="765" y="75" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucMe" value="Registrar métricas&lt;br&gt;anónimas" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="765" y="160" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucVe" value="Verificar número&lt;br&gt;telefónico" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="765" y="364" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucSo" value="Solicitar verificación&lt;br&gt;de identidad" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="765" y="446" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cu02" value="CU-02: Revisar y&lt;br&gt;moderar contenido" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="765" y="567" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ucCa" value="Gestionar categorías&lt;br&gt;y sectores" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Helvetica;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="765" y="665" width="215" height="56" as="geometry" />
+        </mxCell>
+
+        <!-- Asociaciones Actor <-> Caso de uso -->
+        <mxCell id="a1" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actCli" target="cu03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actCli" target="ucOp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actCli" target="ucRp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a4" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actProv" target="ucRp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actProv" target="cu01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actProv" target="ucAc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actProv" target="ucGe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a8" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actProf" target="ucZo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" value="si tiene local" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=9;fontStyle=2;fontColor=#4D4D4D;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="actProf" target="ucLo">
+          <mxGeometry x="0.35" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="a10" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actProp" target="ucLo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a11" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actAdm" target="cu02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actAdm" target="ucCa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Relaciones <<include>> y <<extend>> (UML 2.5) -->
+        <mxCell id="ext1" value="&amp;laquo;extend&amp;raquo;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=10;fontStyle=2;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ucFi" target="cu03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="inc1" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=10;fontStyle=2;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cu03" target="ucMe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="inc2" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=10;fontStyle=2;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cu01" target="ucVe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ext2" value="&amp;laquo;extend&amp;raquo;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=10;fontStyle=2;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ucSo" target="ucAc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -18,6 +18,7 @@
 \usepackage{float}
 \usepackage{fancyhdr}
 \usepackage{caption}
+\usepackage{graphicx}
 \usepackage{tikz}
 \usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc}
 \usepackage[hidelinks]{hyperref}
@@ -471,6 +472,18 @@ RF-04, RF-05, RF-07, RF-08, RF-09, RF-13, RF-15, RF-17 y RF-18 no aparecen en la
 % ==================== F. MODELO DE CASOS DE USO ====================
 \section*{F. Modelo de casos de uso}
 \addcontentsline{toc}{section}{F. Modelo de casos de uso}
+
+\subsection*{F.1. Diagrama general de casos de uso}
+\addcontentsline{toc}{subsection}{F.1. Diagrama general de casos de uso}
+
+La Figura~\ref{fig:casos-uso} presenta el modelo general de casos de uso del sistema NEXORA en notaci\'on UML~2.5. Los actores externos ---\emph{Cliente} (persona o empresa contratante), \emph{Proveedor} (generalizaci\'on de \emph{Profesional independiente} y \emph{Propietario de establecimiento}) y \emph{Administrador}--- se ubican fuera del l\'imite del sistema. Se incluyen relaciones \guillemotleft\emph{include}\guillemotright{} para acciones obligatorias (verificaci\'on telef\'onica al registrarse y registro de m\'etricas an\'onimas al buscar y contactar) y \guillemotleft\emph{extend}\guillemotright{} para comportamientos opcionales (filtrado por ciudad o sector y solicitud opcional de verificaci\'on de identidad). Los casos de uso identificados como \texttt{CU-01}, \texttt{CU-02} y \texttt{CU-03} se especifican en detalle a continuaci\'on; la fuente editable se guarda en \texttt{TA-PFC-02/\allowbreak modelos/\allowbreak diagrama-casos-uso.drawio}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figuras/diagrama-casos-uso.png}
+    \caption{Diagrama general de casos de uso del sistema NEXORA (actores externos, l\'imite del sistema y relaciones \guillemotleft include\guillemotright{} y \guillemotleft extend\guillemotright).}
+    \label{fig:casos-uso}
+\end{figure}
 
 \subsection*{CU-03. Buscar y contactar a un proveedor}
 \addcontentsline{toc}{subsection}{CU-03. Buscar y contactar a un proveedor}
