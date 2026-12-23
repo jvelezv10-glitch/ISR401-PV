@@ -485,6 +485,165 @@ La Figura~\ref{fig:casos-uso} presenta el modelo general de casos de uso del sis
     \label{fig:casos-uso}
 \end{figure}
 
+\subsection*{CU-01. Registrar cuenta y perfil de proveedor}
+\addcontentsline{toc}{subsection}{CU-01. Registrar cuenta y perfil de proveedor}
+
+\begin{table}[H]
+\centering
+\caption{Ficha del caso de uso CU-01}
+\label{tab:cu01}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{|L{4.0cm}|Y|}
+\hline
+\rowcolor{tableheader}
+\textbf{Campo} & \textbf{Descripci\'on} \\
+\hline
+\textbf{ID} & CU-01 \\
+\hline
+\textbf{Nombre} & Registrar cuenta y perfil de proveedor \\
+\hline
+\textbf{Actor principal} & Proveedor (profesional independiente o propietario de establecimiento comercial) \\
+\hline
+\textbf{Objetivo} & Crear una cuenta con n\'umero telef\'onico verificado y publicar el perfil inicial con servicios, especialidad, experiencia y cobertura o datos del local (OB-2) \\
+\hline
+\textbf{Requisitos relacionados} & RF-11, RF-03, RF-12, RF-18 y RF-19 \\
+\hline
+\textbf{Nota} & Si el proveedor trabaja sin local de atenci\'on al p\'ublico, el sistema no solicita ni publica su direcci\'on domiciliaria (RF-03). \\
+\hline
+\end{tabularx}
+\end{table}
+
+\textbf{Precondiciones}
+\begin{itemize}[leftmargin=1.8em, itemsep=2pt]
+    \item Las categor\'ias de servicios y los sectores geogr\'aficos est\'an registrados en el sistema (RF-19).
+    \item El proveedor dispone de un n\'umero telef\'onico activo que no se encuentra asociado a otra cuenta.
+\end{itemize}
+
+\textbf{Flujo principal}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El proveedor solicita registrar una cuenta nueva en el sistema.
+    \item El sistema muestra el formulario de registro e indica los campos obligatorios.
+    \item El proveedor ingresa su nombre, n\'umero telef\'onico, categor\'ia de oficio o negocio, especialidad y a\~nos de experiencia, e indica si atiende en un local abierto al p\'ublico o sin local.
+    \item El sistema verifica que el n\'umero no est\'e registrado, env\'ia un c\'odigo de verificaci\'on al n\'umero telef\'onico ingresado y solicita su confirmaci\'on.
+    \item El proveedor ingresa el c\'odigo de verificaci\'on recibido.
+    \item El sistema valida el c\'odigo, registra la cuenta y solicita los datos de ubicaci\'on y cobertura seg\'un corresponda al tipo de proveedor.
+    \item Si el proveedor trabaja sin local, registra los sectores y cantones donde ofrece sus servicios e indica si emite factura (RF-03, RF-18). Si cuenta con local de atenci\'on al p\'ublico, registra el nombre del local, la direcci\'on f\'isica con ubicaci\'on en mapa, los horarios de atenci\'on (incluidos feriados), si atiende a domicilio o solo en local y si emite factura (RF-12).
+    \item El sistema comprueba que los datos obligatorios est\'en completos, guarda el perfil inicial, lo publica en el directorio y muestra la confirmaci\'on de registro al proveedor.
+\end{enumerate}
+
+\textbf{Flujos alternativos}
+
+\textit{4a. N\'umero telef\'onico ya registrado}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema detecta que el n\'umero telef\'onico ya pertenece a una cuenta existente e informa al proveedor.
+    \item El proveedor ingresa otro n\'umero telef\'onico y el flujo vuelve al paso 3, o cancela el registro para acceder a su cuenta previa.
+\end{enumerate}
+
+\textit{5a. C\'odigo de verificaci\'on incorrecto o expirado}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema informa que el c\'odigo no es v\'alido o ha caducado y ofrece generar uno nuevo.
+    \item El proveedor solicita un nuevo c\'odigo e ingresa el valor recibido; el flujo sigue en el paso 6. Si supera el l\'imite de intentos o decide abandonar el proceso, el caso de uso termina sin crear la cuenta.
+\end{enumerate}
+
+\textit{7a. El proveedor a\~nade informaci\'on complementaria en el registro inicial}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El proveedor incorpora fotograf\'ias de trabajos realizados o del establecimiento (RF-04, RF-12), un precio referencial opcional (RF-05) o el tiempo de garant\'ia ofrecido (RF-09).
+    \item El sistema valida y almacena esos datos junto al perfil, y el flujo contin\'ua en el paso 8.
+\end{enumerate}
+
+\textit{8a. Faltan datos obligatorios}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema se\~nala los campos pendientes conservando la informaci\'on ya ingresada.
+    \item El proveedor completa los campos faltantes y el flujo vuelve al paso 8.
+\end{enumerate}
+
+\textbf{Postcondiciones}
+\begin{itemize}[leftmargin=1.8em, itemsep=2pt]
+    \item \textbf{Si termina con \'exito:} la cuenta queda creada con el n\'umero telef\'onico verificado y el perfil queda publicado en el directorio para ser consultado por los clientes, sin mostrar direcci\'on domiciliaria si el proveedor no tiene local.
+    \item \textbf{Si se cancela o falla la verificaci\'on:} no se crea la cuenta ni se almacena ning\'un perfil en el sistema.
+\end{itemize}
+
+\subsection*{CU-02. Revisar y moderar contenido del sistema}
+\addcontentsline{toc}{subsection}{CU-02. Revisar y moderar contenido del sistema}
+
+\begin{table}[H]
+\centering
+\caption{Ficha del caso de uso CU-02}
+\label{tab:cu02}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{|L{4.0cm}|Y|}
+\hline
+\rowcolor{tableheader}
+\textbf{Campo} & \textbf{Descripci\'on} \\
+\hline
+\textbf{ID} & CU-02 \\
+\hline
+\textbf{Nombre} & Revisar y moderar contenido del sistema \\
+\hline
+\textbf{Actor principal} & Administrador del sistema \\
+\hline
+\textbf{Objetivo} & Revisar perfiles registrados, solicitudes de verificaci\'on, fotograf\'ias publicadas y reportes de rese\~nas o perfiles sospechosos para aprobar, suspender o retirar contenido que no cumpla las normas del sistema \\
+\hline
+\textbf{Requisitos relacionados} & RF-14, RF-15 y RF-13 \\
+\hline
+\textbf{Nota} & Cuando se aprueba una verificaci\'on (RF-13), el sistema muestra \'unicamente el sello ``verificado'' en el perfil, sin publicar n\'umeros de c\'edula ni documentos de respaldo. \\
+\hline
+\end{tabularx}
+\end{table}
+
+\textbf{Precondiciones}
+\begin{itemize}[leftmargin=1.8em, itemsep=2pt]
+    \item El administrador ha iniciado sesi\'on en el sistema con credenciales v\'alidas.
+    \item Existe al menos un reporte pendiente, una solicitud de verificaci\'on o un perfil o fotograf\'ia por revisar.
+\end{itemize}
+
+\textbf{Flujo principal}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El administrador accede a la bandeja de revisi\'on y moderaci\'on del sistema.
+    \item El sistema muestra los elementos pendientes clasificados en reportes de rese\~nas o perfiles sospechosos (RF-15), solicitudes de verificaci\'on (RF-13) y perfiles o fotograf\'ias registradas por revisar (RF-14).
+    \item El administrador selecciona un reporte o un perfil pendiente de revisi\'on.
+    \item El sistema presenta el detalle del caso: motivo del reporte, contenido se\~nalado (rese\~na, fotograf\'ias o datos del perfil) e historial previo del proveedor, si existe.
+    \item El administrador eval\'ua la informaci\'on y comprueba que el contenido incumple las normas del sistema (perfil falso, fotograf\'ias que no corresponden a trabajos reales o rese\~na falsa u ofensiva).
+    \item El administrador selecciona la medida correspondiente ---retirar la rese\~na o fotograf\'ia, o suspender el perfil--- e ingresa el motivo de la resoluci\'on.
+    \item El sistema ejecuta la acci\'on elegida (retira la rese\~na o imagen, o suspende el perfil para que deje de aparecer en las b\'usquedas), guarda la fecha, la hora y el motivo en el historial de moderaci\'on y marca el caso como resuelto.
+    \item El sistema notifica al proveedor afectado el resultado de la moderaci\'on.
+\end{enumerate}
+
+\textbf{Flujos alternativos}
+
+\textit{2a. No existen elementos pendientes de revisi\'on}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema informa que no hay reportes, solicitudes ni perfiles pendientes por revisar y el caso de uso termina.
+\end{enumerate}
+
+\textit{3a. El administrador revisa una solicitud de verificaci\'on de identidad o negocio (RF-13)}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema muestra los documentos de respaldo remitidos por el proveedor \'unicamente en la vista de administraci\'on.
+    \item Si la documentaci\'on es v\'alida, el administrador aprueba la solicitud; el sistema activa el sello ``verificado'' en el perfil sin exponer los documentos al p\'ublico y notifica al proveedor.
+    \item Si la documentaci\'on es insuficiente o presenta inconsistencias, el administrador rechaza la solicitud indicando el motivo y el sistema notifica al proveedor sin activar el sello. El caso de uso termina.
+\end{enumerate}
+
+\textit{5a. El contenido reportado no incumple las normas}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El administrador descarta el reporte e ingresa la justificaci\'on.
+    \item El sistema mantiene publicados el perfil, las fotograf\'ias o la rese\~na sin cambios, registra la decisi\'on en el historial y marca el reporte como resuelto. El caso de uso termina.
+\end{enumerate}
+
+\textit{6a. El administrador omite el motivo de la resoluci\'on}
+\begin{enumerate}[leftmargin=1.8em, itemsep=2pt]
+    \item El sistema solicita ingresar el motivo antes de confirmar el retiro del contenido o la suspensi\'on del perfil.
+    \item El administrador completa el motivo y el flujo contin\'ua en el paso 7.
+\end{enumerate}
+
+\textbf{Postcondiciones}
+\begin{itemize}[leftmargin=1.8em, itemsep=2pt]
+    \item \textbf{Si se retira contenido o se suspende un perfil:} el elemento retirado deja de mostrarse, el perfil suspendido no aparece en las b\'usquedas, el reporte queda marcado como resuelto y la resoluci\'on se conserva en el historial de moderaci\'on.
+    \item \textbf{Si se aprueba una verificaci\'on:} el perfil muestra el sello ``verificado'' sin divulgar documentos personales.
+    \item \textbf{Si se descarta un reporte o se rechaza una verificaci\'on:} el perfil conserva su estado previo y la decisi\'on queda registrada con su fecha, hora y motivo.
+\end{itemize}
+
 \subsection*{CU-03. Buscar y contactar a un proveedor}
 \addcontentsline{toc}{subsection}{CU-03. Buscar y contactar a un proveedor}
 
