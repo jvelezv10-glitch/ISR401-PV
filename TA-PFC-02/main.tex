@@ -92,7 +92,7 @@ Con base en las observaciones emitidas por el docente sobre la entrega 1 (\textt
 \end{tabularx}
 \end{table}
 
-\textbf{Mejora propia del equipo:} Adicionalmente a las observaciones del docente, en \texttt{TA-PFC-02/\allowbreak referencias.bib} se ampliar\'an las referencias IEEE (siete en la entrega 1) con fuentes reales y recientes revisadas por el equipo.
+\textbf{Mejora propia del equipo:} Adicionalmente a las observaciones del docente, en \texttt{TA-PFC-02/\allowbreak referencias.bib} se ampliaron las referencias IEEE (siete en la entrega 1) con fuentes reales y recientes revisadas por el equipo.
 
 % ==================== B. EJECUCION DE LA ELICITACION ====================
 \section*{B. Ejecuci\'on de la elicitaci\'on}
@@ -102,6 +102,8 @@ Con base en las observaciones emitidas por el docente sobre la entrega 1 (\textt
 \addcontentsline{toc}{subsection}{B.1. T\'ecnica ejecutada y cambios respecto al plan}
 
 Del plan de elicitaci\'on de la E1 se ejecutaron dos t\'ecnicas: entrevistas semiestructuradas y encuesta en l\'inea an\'onima a usuarios. El plan ubicaba las entrevistas el 20 de noviembre, pero se aplicaron entre el 18 y el 22 de diciembre de 2026 con diez participantes (\texttt{Nexora-01} y \texttt{Nexora-04} a \texttt{Nexora-12}). Cinco entrevistas ampliadas duraron entre 20 y 31 minutos (\texttt{Nexora-01} y \texttt{Nexora-04} a \texttt{Nexora-07}), y cinco entrevistas complementarias realizadas el 21 y el 22 de diciembre duraron entre 6 min 15 s y 13 min 40 s (\texttt{Nexora-08} a \texttt{Nexora-12}). Tambi\'en se ampliaron los perfiles: dos soldadores, un pintor, un gasfitero independiente, el due\~no de una vidrier\'ia y aluminio, dos propietarios de talleres de herrer\'ia, metalmec\'anica y metalurgia, el propietario de la organizaci\'on cliente desde su rol de empresa contratante y dos clientes o usuarios (incluido un supervisor de obras). Adem\'as, se public\'o el cuestionario de 12 preguntas de la E1 en Google Forms y se recolectaron 30 respuestas an\'onimas entre el 19 y el 22 de diciembre de 2026 (\texttt{Encuesta-01}, cumpliendo la meta inicial de 30): tras reunir 20 respuestas entre el 19 y el 20 de diciembre, el 22 de diciembre cada integrante envi\'o el enlace a cinco personas adicionales para completar la meta. La observaci\'on no participante planificada en la E1 no se realiz\'o por limitaciones de tiempo y de agenda de los establecimientos durante el cierre del per\'iodo; en su lugar, se ampli\'o la elicitaci\'on a diez entrevistas (incluidos tres propietarios de locales y talleres) y se complet\'o la meta de la encuesta.
+
+En un estudio con 24 profesionales de 12 empresas suecas, muchos contaron que en su proyecto usaron m\'as de una t\'ecnica de elicitaci\'on \cite{palomares2021}. En NEXORA tambi\'en se usaron dos: las entrevistas, para conocer cada caso con detalle, y la encuesta, para ver si esos problemas se repet\'ian en m\'as personas.
 
 \subsection*{B.2. Sesiones realizadas}
 \addcontentsline{toc}{subsection}{B.2. Sesiones realizadas}
@@ -477,6 +479,8 @@ RF-04, RF-05, RF-07, RF-08, RF-09, RF-13, RF-15, RF-17 y RF-18 no aparecen en la
 
 Las prioridades las definieron los dos integrantes del equipo, Jostin y Luis. En cada requisito se revisaron tres cosas: si NEXORA puede funcionar sin \'el, qu\'e dicen las entrevistas y la encuesta, y qu\'e otros requisitos lo necesitan seg\'un la secci\'on D.2. Por eso, ning\'un requisito qued\'o con m\'as prioridad que otro del que depende. Los participantes no votaron las prioridades, as\'i que conviene validarlas con ellos m\'as adelante.
 
+Un requisito es Must cuando el proyecto fracasar\'ia o afectar\'ia mucho a los interesados si no se cumple; Should es importante, pero puede esperar, y Could mejora el producto si queda tiempo \cite{vijayakumar2024}. En ese mismo estudio, algunos participantes se\~nalaron que tener demasiados Must no es pr\'actico. Por eso, de los 20 requisitos de NEXORA solo 10 quedaron en Must, y en cada uno se explica qu\'e pasar\'ia si faltara.
+
 \begingroup
 \footnotesize
 \renewcommand{\arraystretch}{1.12}
@@ -839,8 +843,7 @@ Gemini (Google, modelo Gemini 4) & Paca Pilataza L. A. & Corregir la ortograf\'i
 \textbf{Lo que se hizo sin IA:} las diez entrevistas, la encuesta, la firma y el escaneo de los consentimientos y el c\'alculo de las huellas SHA-256, que cada integrante obtuvo en su computadora con \texttt{Get-FileHash}. Ning\'un audio ni consentimiento firmado se pas\'o por una herramienta de IA; solo se usaron las notas anonimizadas y las respuestas an\'onimas de la encuesta.
 
 % ==================== REFERENCIAS ====================
-% Se activa cuando el texto tenga la primera cita (\cite{...}):
-% \bibliographystyle{ieeetr}
-% \bibliography{referencias}
+\bibliographystyle{ieeetr}
+\bibliography{referencias}
 
 \end{document}
