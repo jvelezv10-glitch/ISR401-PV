@@ -280,9 +280,9 @@ RF-05 & El sistema deber\'a permitir al profesional y al propietario indicar, de
 \hline
 RF-06 & El sistema deber\'a permitir al cliente abrir una conversaci\'on de WhatsApp o iniciar una llamada con el profesional o propietario desde su perfil. & Nexora-01~[24:53], Nexora-04~[17:56], Nexora-05~[16:24], Nexora-06~[15:23], Nexora-07~[16:35], Nexora-11~[04:14] \\
 \hline
-RF-07 & El sistema deber\'a permitir al cliente que reciba un enlace de opini\'on publicar una opini\'on sobre un servicio recibido, con una calificaci\'on de una a cinco estrellas y un comentario. El sistema deber\'a registrar y mostrar autom\'aticamente la fecha de publicaci\'on, sin que el cliente pueda modificarla. & Nexora-04~[20:31], Nexora-05~[22:45], Nexora-07~[16:54], Encuesta-01~(P10, P11) \\
+RF-07 & El sistema deber\'a permitir al cliente que reciba un enlace de opini\'on publicar una opini\'on sobre un servicio recibido, con una calificaci\'on de una a cinco estrellas y un comentario. El sistema deber\'a registrar y mostrar autom\'aticamente la fecha de publicaci\'on, sin que el cliente pueda modificarla. El sistema no deber\'a permitir al profesional ni al propietario eliminar las opiniones recibidas. & Nexora-04~[20:31], Nexora-05~[22:45], Nexora-07~[16:54], Encuesta-01~(P10, P11) \\
 \hline
-RF-08 & El sistema deber\'a permitir al profesional y al propietario publicar una respuesta a cada opini\'on recibida en su perfil. El sistema no deber\'a permitirles eliminar las opiniones recibidas. & Nexora-04~[20:31] y~[20:59], Nexora-06~[22:55], Nexora-07~[17:17] \\
+RF-08 & El sistema deber\'a permitir al profesional y al propietario publicar una respuesta a cada opini\'on recibida en su perfil. & Nexora-04~[20:31] y~[20:59], Nexora-06~[22:55], Nexora-07~[17:17] \\
 \hline
 RF-09 & El sistema deber\'a permitir al profesional y al propietario indicar en su perfil el tiempo de garant\'ia que ofrecen por cada servicio. & Nexora-05~[06:49], Nexora-06~[10:19], Nexora-07~[19:33], Nexora-12~[03:29] y~[03:57] \\
 \hline
@@ -333,7 +333,7 @@ RF-20 & El sistema deber\'a registrar la fecha, la hora y los filtros de cada b\
     \item \textbf{El cliente:} Nexora-05 no quiere crear una cuenta con correo y contrase\~na solo para preguntar [19:07], y dejar\'ia una rese\~na si le llega un mensaje despu\'es del trabajo [22:45].
     \item \textbf{El negocio:} Nexora-06 pide que solo opine quien fue cliente de verdad [22:55].
     \item \textbf{Decisi\'on:} ver perfiles seguir\'a siendo libre, pero para opinar se necesitar\'a un enlace de un solo uso que el proveedor env\'ia al terminar el trabajo. La idea la dio Nexora-06 [23:43]. Se descart\'o exigir una cuenta, porque una cuenta no demuestra que hubo un trabajo.
-    \item \textbf{Debilidad:} queda una debilidad: el proveedor podr\'ia enviar el enlace solo a clientes contentos. Se acepta por ahora, porque es peor que opine alguien que nunca fue cliente: Nexora-06 se\~nala que una rese\~na mala espanta clientes [08:18] y pide que solo opine quien contrat\'o el servicio [22:55]. Quien reciba el enlace podr\'a publicar una opini\'on buena o mala, y el proveedor podr\'a responderla (RF-08), pero no borrarla. Este punto se revisar\'a cuando haya opiniones reales en la plataforma.
+    \item \textbf{Debilidad:} queda una debilidad: el proveedor podr\'ia enviar el enlace solo a clientes contentos. Se acepta por ahora, porque es peor que opine alguien que nunca fue cliente: Nexora-06 se\~nala que una rese\~na mala espanta clientes [08:18] y pide que solo opine quien contrat\'o el servicio [22:55]. Quien reciba el enlace podr\'a publicar una opini\'on buena o mala, y el proveedor podr\'a responderla (RF-08), pero no borrarla (RF-07). Este punto se revisar\'a cuando haya opiniones reales en la plataforma.
     \item \textbf{Qu\'e cambia:} RF-10 se mantiene. En RF-07, el inicio pasa a ser: ``El sistema deber\'a permitir al cliente que reciba un enlace de opini\'on publicar una opini\'on\ldots{}''. Se agrega RF-17: ``El sistema deber\'a permitir al profesional y al propietario generar un enlace de opini\'on de un solo uso para cada servicio terminado.'' Fuente: Nexora-06 [23:43], Nexora-05 [22:45].
 \end{itemize}
 
@@ -401,7 +401,7 @@ Para comprobar si faltan requisitos se compararon los hallazgos de la secci\'on 
 \hline
 Nadie puede retirar una rese\~na falsa u ofensiva, aunque s\'i reportarla & Nexora-06 [22:55] & Cambia RF-14: el administrador tambi\'en podr\'a retirar rese\~nas reportadas. Sin eso, RF-15 no tendr\'ia efecto. \\
 \hline
-Ning\'un requisito impide que el proveedor borre opiniones & Nexora-04 [20:31] & Cambia RF-08: se agrega ``El sistema no deber\'a permitirles eliminar las opiniones recibidas.'' \\
+Ning\'un requisito impide que el proveedor borre opiniones & Nexora-04 [20:31] & Cambia RF-07: se agrega ``El sistema no deber\'a permitir al profesional ni al propietario eliminar las opiniones recibidas.'' \\
 \hline
 El independiente sin local no puede indicar que emite factura & Nexora-05 [11:21] & Se agrega RF-18. Las empresas la piden y RF-12 solo cubre a quien tiene local. \\
 \hline
@@ -474,6 +474,79 @@ RF-04, RF-05, RF-07, RF-08, RF-09, RF-13, RF-15, RF-17 y RF-18 no aparecen en la
 % ==================== E. PRIORIZACION MOSCOW ====================
 \section*{E. Priorizaci\'on MoSCoW}
 \addcontentsline{toc}{section}{E. Priorizaci\'on MoSCoW}
+
+Las prioridades las definieron los dos integrantes del equipo, Jostin y Luis. En cada requisito se revisaron tres cosas: si NEXORA puede funcionar sin \'el, qu\'e dicen las entrevistas y la encuesta, y qu\'e otros requisitos lo necesitan seg\'un la secci\'on D.2. Por eso, ning\'un requisito qued\'o con m\'as prioridad que otro del que depende. Los participantes no votaron las prioridades, as\'i que conviene validarlas con ellos m\'as adelante.
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{|L{1.3cm}|L{6.6cm}|L{6.6cm}|}
+\caption{Priorizaci\'on MoSCoW de los requisitos funcionales}\label{tab:moscow} \\
+\hline
+\rowcolor{tableheader}
+\textbf{ID} & \textbf{Valor de negocio} & \textbf{Riesgo si no se incluye} \\
+\hline
+\endfirsthead
+\hline
+\rowcolor{tableheader}
+\textbf{ID} & \textbf{Valor de negocio} & \textbf{Riesgo si no se incluye} \\
+\hline
+\endhead
+\rowcolor{tableheader}
+\multicolumn{3}{|l|}{\textbf{Must (10 requisitos)}} \\*
+\hline
+RF-01 & El cliente encuentra a quien hace justo el trabajo que necesita (OB-1). & Tendr\'ia que revisar perfil por perfil, y NEXORA no resolver\'ia el problema principal. \\
+\hline
+RF-02 & Ayuda a las 11 de 30 personas que no encontraron a nadie cerca (OB-3). & Saldr\'ian proveedores de otras ciudades, como ya pasa en redes sociales. \\
+\hline
+RF-03 & El profesional recibe pedidos solo de las zonas donde trabaja, sin mostrar su casa. & El filtro por sector no tendr\'ia datos de los independientes. \\
+\hline
+RF-04 & El cliente ve la calidad del trabajo antes de llamar; 21 de 29 le dieron 4 o 5 de importancia. & 14 de 29 desconf\'ian de un perfil sin fotos y podr\'ian no contactar. \\
+\hline
+RF-06 & El cliente habla directo con el proveedor, que es donde termina OB-1. & Encontrar\'ia al proveedor, pero no podr\'ia comunicarse con \'el. \\
+\hline
+RF-10 & El cliente consulta sin dar sus datos ni crear contrase\~nas. & Nadie podr\'ia ver los perfiles, porque no hay un registro para clientes. \\
+\hline
+RF-11 & El proveedor tiene un perfil propio con un n\'umero comprobado (OB-2). & No habr\'ia perfiles, y de este requisito dependen otros nueve de forma directa. \\
+\hline
+RF-12 & El cliente sabe d\'onde queda el local y a qu\'e hora atiende. & 15 de 29 desconf\'ian si no se dice la ubicaci\'on, y los locales no saldr\'ian al filtrar por sector. \\
+\hline
+RF-14 & El administrador puede sacar perfiles falsos del directorio. & Como los perfiles se publican al registrarse, uno falso se quedar\'ia ah\'i sin que nadie pudiera retirarlo. \\
+\hline
+RF-19 & Todos los proveedores usan la misma lista de oficios y sectores. & Un mismo oficio estar\'ia escrito de varias formas y la b\'usqueda fallar\'ia. \\
+\hline
+\rowcolor{tableheader}
+\multicolumn{3}{|l|}{\textbf{Should (6 requisitos)}} \\*
+\hline
+RF-07 & El cliente conoce la experiencia de otros; 18 de 29 quieren ver opiniones antes de contactar. & Tendr\'ia que decidir solo con lo que el proveedor dice de s\'i mismo. \\
+\hline
+RF-13 & El proveedor serio se distingue de un desconocido. & Seguir\'ia la duda de las 17 de 30 personas que no sab\'ian si el profesional era de confianza. \\
+\hline
+RF-15 & Los usuarios avisan de rese\~nas falsas y perfiles sospechosos. & El administrador tendr\'ia que encontrarlos solo y tardar\'ia m\'as. \\
+\hline
+RF-16 & El proveedor no pierde clientes cuando cambia de n\'umero u horario. & Habr\'ia n\'umeros viejos, como los que Nexora-10 encontr\'o en redes [03:55]. \\
+\hline
+RF-17 & Solo opina quien recibi\'o un servicio, como pide Nexora-06 [22:55]. & No se podr\'ian publicar opiniones, porque RF-07 necesita el enlace. \\
+\hline
+RF-20 & El equipo puede medir si se cumplen OB-1 y OB-3. & El sistema funcionar\'ia, pero no habr\'ia datos para saber si mejor\'o la b\'usqueda. \\
+\hline
+\rowcolor{tableheader}
+\multicolumn{3}{|l|}{\textbf{Could (4 requisitos)}} \\*
+\hline
+RF-05 & El cliente tiene una idea del costo antes de escribir. & Tendr\'ia que preguntarlo por WhatsApp; solo 6 de 29 lo pidieron como dato previo. \\
+\hline
+RF-08 & El proveedor puede dar su versi\'on ante una cr\'itica injusta. & La cr\'itica quedar\'ia sin respuesta, aunque todav\'ia se podr\'ia reportar. \\
+\hline
+RF-09 & El cliente sabe si el trabajo tiene respaldo y por cu\'anto tiempo. & Tendr\'ia que acordarlo de palabra, y podr\'ia haber reclamos. \\
+\hline
+RF-18 & El independiente puede atraer a empresas que piden factura. & La empresa se enterar\'ia reci\'en al contactarlo; afecta a pocos casos. \\
+\hline
+\end{longtable}
+\endgroup
+
+\textbf{Won't:} ninguno de los 20 requisitos qued\'o en esta categor\'ia. Lo que no va en esta versi\'on se descart\'o en la secci\'on D.3: indicar qui\'en pone los materiales, y manejar pagos o anticipos.
+
+\textbf{Decisi\'on m\'as dif\'icil:} la decisi\'on m\'as dif\'icil fue dejar las opiniones (RF-07) en Should y las fotos (RF-04) en Must. Antes de contactar, m\'as personas quieren ver opiniones (18 de 29) que fotos (16 de 29), as\'i que podr\'ia parecer que las opiniones van primero. Se decidi\'o al rev\'es porque el proveedor puede subir fotos desde el primer d\'ia, mientras que las opiniones solo aparecen cuando ya hubo trabajos terminados. Al inicio casi todos los perfiles estar\'ian sin opiniones, y NEXORA igual podr\'ia usarse. Adem\'as, que falten fotos genera m\'as desconfianza (14 de 29) que la falta de opiniones (11 de 29). RF-07 y RF-17 ser\'ian los primeros en agregarse despu\'es de los Must.
 
 % ==================== F. MODELO DE CASOS DE USO ====================
 \section*{F. Modelo de casos de uso}
@@ -740,6 +813,30 @@ La Figura~\ref{fig:casos-uso} presenta el modelo general de casos de uso del sis
 % ==================== G. DECLARACION DE USO DE IA ====================
 \section*{G. Declaraci\'on de uso de inteligencia artificial}
 \addcontentsline{toc}{section}{G. Declaraci\'on de uso de inteligencia artificial}
+
+El equipo us\'o herramientas de inteligencia artificial (IA) como apoyo en esta entrega. En la Tabla~\ref{tab:ia} se indica cu\'al us\'o cada integrante y para qu\'e. No se us\'o ninguna otra.
+
+\begin{table}[H]
+\centering
+\caption{Herramientas de IA utilizadas y prop\'osito}
+\label{tab:ia}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{|L{3.3cm}|L{2.4cm}|Y|}
+\hline
+\rowcolor{tableheader}
+\textbf{Herramienta} & \textbf{Usada por} & \textbf{Para qu\'e se us\'o} \\
+\hline
+Claude Code (Anthropic, modelo Claude Opus 5.6) & V\'elez Vinces J. G. & Pasar los textos a \LaTeX{} y armar las tablas, compilar y corregir la ortograf\'ia. Dar gu\'ias de lo que deb\'ia tener cada secci\'on. Comprobar los datos y las citas de las entrevistas y la encuesta, y se\~nalar errores, vac\'ios y mejoras, tambi\'en en las partes de Luis. Ajustar la redacci\'on de RF-06, RF-07, RF-08, RF-11 y RF-14 seg\'un lo decidido por el equipo, y ordenar la redacci\'on de esta declaraci\'on con lo que indicaron los integrantes. \\
+\hline
+Gemini (Google, modelo Gemini 4) & Paca Pilataza L. A. & Corregir la ortograf\'ia, pasar los textos a \LaTeX{}, compilar, comprobar datos y revisar los \emph{commits} antes de subirlos. \\
+\hline
+\end{tabularx}
+\end{table}
+
+\textbf{C\'omo se verific\'o:} cada integrante ley\'o lo que le devolvi\'o la herramienta antes de aceptarlo. Cuando la IA se\~nalaba un error, el integrante correg\'ia el texto y lo volv\'ia a revisar. Los minutos citados se compararon con las notas de las entrevistas, y los porcentajes con el archivo de respuestas de la encuesta. Despu\'es de cada cambio se compil\'o el documento para comprobar que no tuviera errores ni desbordes.
+
+\textbf{Lo que se hizo sin IA:} las diez entrevistas, la encuesta, la firma y el escaneo de los consentimientos y el c\'alculo de las huellas SHA-256, que cada integrante obtuvo en su computadora con \texttt{Get-FileHash}. Ning\'un audio ni consentimiento firmado se pas\'o por una herramienta de IA; solo se usaron las notas anonimizadas y las respuestas an\'onimas de la encuesta.
 
 % ==================== REFERENCIAS ====================
 % Se activa cuando el texto tenga la primera cita (\cite{...}):
