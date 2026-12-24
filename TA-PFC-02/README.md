@@ -2,11 +2,12 @@
 
 Entrega 2 del Proyecto Fin de Curso (PFC) de Ingeniería de Requerimientos (ISR-401), paralelo B: elicitación con evidencias, análisis, priorización y casos de uso.
 
-## Contenido actual
+## Contenido
 
 | Archivo / carpeta | Descripción |
 |---|---|
 | `main.tex` | Documento principal de la entrega 2 (secciones A a G) |
+| `main.pdf` | Documento final compilado a partir de `main.tex` |
 | `referencias.bib` | Referencias bibliográficas en formato BibTeX, estilo IEEE (`ieeetr`) |
 | `evidencias/` | Notas anonimizadas de las diez entrevistas (`Nexora-01` y `Nexora-04` a `Nexora-12`, un archivo `.md` por entrevista), resultados de la encuesta a usuarios (`2026-12-21_encuesta_resumen.md` y `2026-12-22_encuesta_respuestas.csv`, 30 respuestas anónimas) y `MANIFIESTO.md` con las huellas SHA-256 de los audios y consentimientos privados |
 | `figuras/` | Imagen exportada del diagrama general de casos de uso (`diagrama-casos-uso.png`) |
@@ -31,6 +32,6 @@ pdflatex main
 pdflatex main
 ```
 
-Mientras el documento no tenga citas, `bibtex main` avisa que no encontró citas; el PDF se genera igual con `pdflatex`.
+Los comandos se ejecutan en ese orden. `bibtex` arma las referencias, y las dos últimas pasadas de `pdflatex` completan las citas y la numeración. El resultado es `main.pdf`.
 
 En Overleaf: subir `main.tex`, `referencias.bib` y la carpeta `figuras/`, elegir *Compiler* = **pdfLaTeX** y *Main document* = **main.tex**, y pulsar **Recompilar**.

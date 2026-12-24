@@ -15,6 +15,7 @@
 \usepackage{xcolor}
 \usepackage{colortbl}
 \usepackage{enumitem}
+\setlist{beginpenalty=10000}
 \usepackage{float}
 \usepackage{fancyhdr}
 \usepackage{caption}
@@ -108,17 +109,21 @@ En un estudio con 24 profesionales de 12 empresas suecas, muchos contaron que en
 \subsection*{B.2. Sesiones realizadas}
 \addcontentsline{toc}{subsection}{B.2. Sesiones realizadas}
 
-\begin{table}[H]
-\centering
-\caption{Sesiones de elicitaci\'on realizadas}
-\label{tab:sesiones}
+\begingroup
 \scriptsize
 \renewcommand{\arraystretch}{1.08}
-\begin{tabularx}{\textwidth}{|L{1.45cm}|L{2.25cm}|C{1.2cm}|L{1.75cm}|C{1.5cm}|C{1.6cm}|Y|}
+\begin{longtable}{|L{1.45cm}|L{2.25cm}|C{1.2cm}|L{1.75cm}|C{1.5cm}|C{1.6cm}|L{2.85cm}|}
+\caption{Sesiones de elicitaci\'on realizadas}\label{tab:sesiones} \\
 \hline
 \rowcolor{tableheader}
 \textbf{C\'odigo} & \textbf{Rol} & \textbf{Parte interesada} & \textbf{T\'ecnica} & \textbf{Fecha} & \textbf{Duraci\'on} & \textbf{Evidencia} \\
 \hline
+\endfirsthead
+\hline
+\rowcolor{tableheader}
+\textbf{C\'odigo} & \textbf{Rol} & \textbf{Parte interesada} & \textbf{T\'ecnica} & \textbf{Fecha} & \textbf{Duraci\'on} & \textbf{Evidencia} \\
+\hline
+\endhead
 Nexora-04 & Soldador con taller propio & 1 y 2 & Entrevista semiestructurada & 18/12/2026 & 22 min 52 s & \texttt{2026-12-18\_\allowbreak Nexora-04\_\allowbreak notas.md}; audio y consentimiento en \texttt{MANIFIESTO} \\
 \hline
 Nexora-05 & Soldador independiente sin local & 1 y 2 & Entrevista semiestructurada & 18/12/2026 & 25 min 28 s & \texttt{2026-12-18\_\allowbreak Nexora-05\_\allowbreak notas.md}; audio y consentimiento en \texttt{MANIFIESTO} \\
@@ -141,8 +146,8 @@ Nexora-12 & Propietario de taller de metalurgia y cerrajer\'ia & 3 & Entrevista 
 \hline
 Encuesta-01 & Ciudadanos y usuarios de Quevedo ($N=30$) & 1 & Encuesta en l\'inea an\'onima & 19--22/12/2026 & 30 respuestas & \texttt{2026-12-21\_\allowbreak encuesta\_\allowbreak resumen.md} y \texttt{2026-12-22\_\allowbreak encuesta\_\allowbreak respuestas.csv} (sin datos personales) \\
 \hline
-\end{tabularx}
-\end{table}
+\end{longtable}
+\endgroup
 
 Los dos soldadores y el pintor son parte interesada 1 y 2 porque respondieron como clientes que contratan otros oficios y como profesionales que ofrecen el suyo. El due\~no de la vidrier\'ia es 3 y 5 porque tiene local y tambi\'en subcontrata instaladores independientes. \texttt{Nexora-08} y \texttt{Nexora-10} corresponden a parte interesada 1 (clientes o usuarios), \texttt{Nexora-09} a parte interesada 2 (profesional independiente), y \texttt{Nexora-11} y \texttt{Nexora-12} a parte interesada 3 (propietarios de establecimientos comerciales).
 
@@ -255,6 +260,8 @@ Solo Nexora-01 es familiar directo de un integrante del equipo, como se declar\'
 
 En la siguiente tabla se presentan los requisitos funcionales candidatos de NEXORA. La mayor\'ia sali\'o de las diez entrevistas de esta entrega. Algunos tambi\'en se apoyan en la encuesta a usuarios, y otros vienen de los objetivos y las partes interesadas de la E1. La columna ``Fuente'' indica de d\'onde sale cada requisito. En las entrevistas se pone el c\'odigo del participante y el minuto del audio donde empieza la respuesta, por ejemplo Nexora-05 [03:19]. En la encuesta se pone Encuesta-01 y el n\'umero de pregunta, por ejemplo P11. ``E1'' se refiere a la primera entrega, junto con el objetivo o la parte interesada que corresponde. Las notas de las entrevistas y el resumen de la encuesta est\'an en \texttt{TA-PFC-02/evidencias/}.
 
+La norma ISO/IEC/IEEE 29148 define un requisito como un enunciado que expresa una necesidad, junto con sus restricciones y condiciones \cite{iso29148}. Para revisarlos se tomaron en cuenta tres criterios del IREB \cite{ireb2026}: que sean adecuados, no ambiguos y verificables. Por eso cada requisito tiene una fuente que muestra de d\'onde sali\'o la necesidad, RF-02 aclara que se puede filtrar por ciudad, por sector o por ambos, y RF-07 fija una calificaci\'on de una a cinco estrellas, que se puede comprobar.
+
 \begingroup
 \footnotesize
 \renewcommand{\arraystretch}{1.08}
@@ -319,6 +326,8 @@ RF-20 & El sistema deber\'a registrar la fecha, la hora y los filtros de cada b\
 
 \subsection*{D.1. Conflictos entre requisitos}
 \addcontentsline{toc}{subsection}{D.1. Conflictos entre requisitos}
+
+Para cada conflicto se siguieron las cuatro tareas del IREB: identificarlo, analizarlo, resolverlo y documentar la decisi\'on \cite{ireb2026}. Los conflictos 1 y 2 se resolvieron con algo parecido a un compromiso, porque cada parte cede un poco: el precio se muestra, pero es opcional y referencial, y los perfiles se ven sin cuenta, pero para opinar hace falta un enlace. El conflicto 3 se parece m\'as a una definici\'on de variantes, porque la direcci\'on se muestra o no seg\'un si hay un local que atiende al p\'ublico. Las decisiones las tom\'o el equipo a partir de las entrevistas, as\'i que falta validarlas con los participantes.
 
 \textbf{Conflicto 1. Mostrar el precio o no comprometerse con uno (RF-05)}
 \begin{itemize}[leftmargin=1.5em, itemsep=2pt]
@@ -466,7 +475,7 @@ OB-3. Ofrecer opciones cercanas & RF-02, RF-03, RF-12, RF-19 y RF-20 \\
 \end{tabularx}
 \end{table}
 
-La organizaci\'on cliente usa el sistema como propietaria de un establecimiento o como empresa que contrata. Los gremios y la Superintendencia no lo usan directamente. La protecci\'on de datos se refleja en RF-03, RF-13 y RF-20.
+La organizaci\'on cliente usa el sistema como propietaria de un establecimiento o como empresa que contrata. Los gremios y la Superintendencia no lo usan directamente. El art\'iculo 10, letra e, de la LOPDP pide que los datos personales se limiten a lo estrictamente necesario para su finalidad \cite{lopdp2021}. Por eso el profesional sin local no tiene que publicar su domicilio (RF-03), la c\'edula no se muestra en el perfil (RF-13) y las b\'usquedas se guardan sin datos que identifiquen al cliente (RF-20).
 
 \subsection*{D.4. Requisitos sin un objetivo de negocio directo}
 \addcontentsline{toc}{subsection}{D.4. Requisitos sin un objetivo de negocio directo}
@@ -831,7 +840,7 @@ El equipo us\'o herramientas de inteligencia artificial (IA) como apoyo en esta 
 \rowcolor{tableheader}
 \textbf{Herramienta} & \textbf{Usada por} & \textbf{Para qu\'e se us\'o} \\
 \hline
-Claude Code (Anthropic, modelo Claude Opus 5.6) & V\'elez Vinces J. G. & Pasar los textos a \LaTeX{} y armar las tablas, compilar y corregir la ortograf\'ia. Dar gu\'ias de lo que deb\'ia tener cada secci\'on. Comprobar los datos y las citas de las entrevistas y la encuesta, y se\~nalar errores, vac\'ios y mejoras, tambi\'en en las partes de Luis. Ajustar la redacci\'on de RF-06, RF-07, RF-08, RF-11 y RF-14 seg\'un lo decidido por el equipo, y ordenar la redacci\'on de esta declaraci\'on con lo que indicaron los integrantes. \\
+Claude Code (Anthropic, modelo Claude Opus 5.6) & V\'elez Vinces J. G. & Pasar los textos a \LaTeX{} y armar las tablas, compilar y corregir la ortograf\'ia. Dar gu\'ias de lo que deb\'ia tener cada secci\'on. Buscar fuentes para las referencias, que ley\'o el integrante. Comprobar los datos y las citas de las entrevistas y la encuesta, y se\~nalar errores, vac\'ios y mejoras, tambi\'en en las partes de Luis. Ajustar la redacci\'on de RF-06, RF-07, RF-08, RF-11 y RF-14 seg\'un lo decidido por el equipo, y ordenar la redacci\'on de esta declaraci\'on con lo que indicaron los integrantes. \\
 \hline
 Gemini (Google, modelo Gemini 4) & Paca Pilataza L. A. & Corregir la ortograf\'ia, pasar los textos a \LaTeX{}, compilar, comprobar datos y revisar los \emph{commits} antes de subirlos. \\
 \hline
