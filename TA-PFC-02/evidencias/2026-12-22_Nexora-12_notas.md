@@ -2,6 +2,7 @@
 
 - **Código del participante:** Nexora-12
 - **Rol:** Propietario de taller de metalurgia, acero inoxidable y cerrajería (establecimiento comercial)
+- **Aclaración sobre el nombre de los archivos:** En el minuto `[00:00]` de la grabación se presentó inicialmente al participante como maestro de aluminio y vidrio, por lo que el audio y el consentimiento registrados en `MANIFIESTO.md` conservan la etiqueta `AluminioYVidrio`. En el minuto `[02:20]`, el entrevistado aclaró que su taller realiza trabajos de metalurgia, acero al carbón, acero inoxidable, cubiertas y cerrajería; por ese motivo, ese es el rol que figura en estas notas y en el documento.
 - **Fecha:** 22/12/2026
 - **Horario aproximado:** 15:00–15:07
 - **Duración de la grabación:** 00:06:58 (ver `MANIFIESTO.md`)
